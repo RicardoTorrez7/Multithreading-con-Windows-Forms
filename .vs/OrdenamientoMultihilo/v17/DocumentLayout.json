@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\RICARDO TORREZ\\Desktop\\PROGRAMACION VISUAL I\\OrdenamientoMultihilo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{282299F3-B019-49BF-889B-2AADFEF4595E}|OrdenamientoMultihilo.csproj|C:\\Users\\RICARDO TORREZ\\Desktop\\PROGRAMACION VISUAL I\\OrdenamientoMultihilo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{282299F3-B019-49BF-889B-2AADFEF4595E}|OrdenamientoMultihilo.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282299F3-B019-49BF-889B-2AADFEF4595E}|OrdenamientoMultihilo.csproj|c:\\users\\ricardo torrez\\desktop\\programacion visual i\\ordenamientomultihilo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{282299F3-B019-49BF-889B-2AADFEF4595E}|OrdenamientoMultihilo.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\RICARDO TORREZ\\Desktop\\PROGRAMACION VISUAL I\\OrdenamientoMultihilo\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\RICARDO TORREZ\\Desktop\\PROGRAMACION VISUAL I\\OrdenamientoMultihilo\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T23:27:28.799Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\RICARDO TORREZ\\Desktop\\PROGRAMACION VISUAL I\\OrdenamientoMultihilo\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\RICARDO TORREZ\\Desktop\\PROGRAMACION VISUAL I\\OrdenamientoMultihilo\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T20:23:52.961Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

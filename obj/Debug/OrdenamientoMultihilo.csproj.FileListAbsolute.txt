@@ -1,0 +1,32 @@
+C:\Users\kelvi\Desktop\SEXTO SEMESTRE FULL\PROGRA VISUAL1\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.exe.config
+C:\Users\kelvi\Desktop\SEXTO SEMESTRE FULL\PROGRA VISUAL1\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.exe
+C:\Users\kelvi\Desktop\SEXTO SEMESTRE FULL\PROGRA VISUAL1\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.pdb
+C:\Users\kelvi\Desktop\SEXTO SEMESTRE FULL\PROGRA VISUAL1\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.AssemblyReference.cache
+C:\Users\kelvi\Desktop\SEXTO SEMESTRE FULL\PROGRA VISUAL1\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.Form1.resources
+C:\Users\kelvi\Desktop\SEXTO SEMESTRE FULL\PROGRA VISUAL1\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.Properties.Resources.resources
+C:\Users\kelvi\Desktop\SEXTO SEMESTRE FULL\PROGRA VISUAL1\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.GenerateResource.cache
+C:\Users\kelvi\Desktop\SEXTO SEMESTRE FULL\PROGRA VISUAL1\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.CoreCompileInputs.cache
+C:\Users\kelvi\Desktop\SEXTO SEMESTRE FULL\PROGRA VISUAL1\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.exe
+C:\Users\kelvi\Desktop\SEXTO SEMESTRE FULL\PROGRA VISUAL1\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.pdb
+C:\Users\kelvi\Desktop\SEXTO SEMESTRE FULL\PROGRA VISUAL1\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.exe.config
+C:\Users\RICARDO TORREZ\Desktop\INGENIERIA EN SISTEMAS DE INFORMACION\PROGRAMACION VISUAL\OrdenamientoMultihilo\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.exe.config
+C:\Users\RICARDO TORREZ\Desktop\INGENIERIA EN SISTEMAS DE INFORMACION\PROGRAMACION VISUAL\OrdenamientoMultihilo\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.exe
+C:\Users\RICARDO TORREZ\Desktop\INGENIERIA EN SISTEMAS DE INFORMACION\PROGRAMACION VISUAL\OrdenamientoMultihilo\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.pdb
+C:\Users\RICARDO TORREZ\Desktop\INGENIERIA EN SISTEMAS DE INFORMACION\PROGRAMACION VISUAL\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.AssemblyReference.cache
+C:\Users\RICARDO TORREZ\Desktop\INGENIERIA EN SISTEMAS DE INFORMACION\PROGRAMACION VISUAL\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.exe.config
+C:\Users\RICARDO TORREZ\Desktop\INGENIERIA EN SISTEMAS DE INFORMACION\PROGRAMACION VISUAL\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.Form1.resources
+C:\Users\RICARDO TORREZ\Desktop\INGENIERIA EN SISTEMAS DE INFORMACION\PROGRAMACION VISUAL\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.Properties.Resources.resources
+C:\Users\RICARDO TORREZ\Desktop\INGENIERIA EN SISTEMAS DE INFORMACION\PROGRAMACION VISUAL\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.GenerateResource.cache
+C:\Users\RICARDO TORREZ\Desktop\INGENIERIA EN SISTEMAS DE INFORMACION\PROGRAMACION VISUAL\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.CoreCompileInputs.cache
+C:\Users\RICARDO TORREZ\Desktop\INGENIERIA EN SISTEMAS DE INFORMACION\PROGRAMACION VISUAL\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.exe
+C:\Users\RICARDO TORREZ\Desktop\INGENIERIA EN SISTEMAS DE INFORMACION\PROGRAMACION VISUAL\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.pdb
+C:\Users\RICARDO TORREZ\Desktop\PROGRAMACION VISUAL I\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.exe.config
+C:\Users\RICARDO TORREZ\Desktop\PROGRAMACION VISUAL I\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.exe
+C:\Users\RICARDO TORREZ\Desktop\PROGRAMACION VISUAL I\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.pdb
+C:\Users\RICARDO TORREZ\Desktop\PROGRAMACION VISUAL I\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.AssemblyReference.cache
+C:\Users\RICARDO TORREZ\Desktop\PROGRAMACION VISUAL I\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.Form1.resources
+C:\Users\RICARDO TORREZ\Desktop\PROGRAMACION VISUAL I\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.Properties.Resources.resources
+C:\Users\RICARDO TORREZ\Desktop\PROGRAMACION VISUAL I\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.GenerateResource.cache
+C:\Users\RICARDO TORREZ\Desktop\PROGRAMACION VISUAL I\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.CoreCompileInputs.cache
+C:\Users\RICARDO TORREZ\Desktop\PROGRAMACION VISUAL I\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.exe
+C:\Users\RICARDO TORREZ\Desktop\PROGRAMACION VISUAL I\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.pdb
